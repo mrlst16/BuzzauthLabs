@@ -3,7 +3,7 @@
 ################################################################################
 
 /.vs
-/VulnerableServer/VulnerableServer/.vs/VulnerableServer
-/VulnerableServer/VulnerableServer/obj
+**/.vs/
 /.claude
-/VulnerableServer/VulnerableServer/bin/Debug/net8.0
+**/bin/
+**/obj/
