@@ -1,0 +1,9 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs
+/VulnerableServer/VulnerableServer/.vs/VulnerableServer
+/VulnerableServer/VulnerableServer/obj
+/.claude
+/VulnerableServer/VulnerableServer/bin/Debug/net8.0
