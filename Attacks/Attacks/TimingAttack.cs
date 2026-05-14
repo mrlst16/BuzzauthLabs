@@ -27,7 +27,7 @@ namespace Attacks
                     guess[position] = (byte)candidate;
 
                     // Send many probes and average — network jitter is noisy
-                    long avgNs = MeasureAverageResponseTime(guess, probes: 500);
+                    long avgNs = MeasureAverageResponseTime(guess, probes: 1000);
 
                     if (avgNs > bestTime)
                     {

@@ -6,7 +6,7 @@ namespace VulnerableServer.Controllers
 {
     public class TimingAttacksController : Controller
     {
-        private string _secret = "SeCrETkeY";
+        private string _secret = "cHl";
 
         [HttpPost("compare-hash-to-stored")]
         public async Task<IActionResult> CompareHashToStoredAsyn([FromBody] string str)
@@ -26,6 +26,7 @@ namespace VulnerableServer.Controllers
             {
                 if (storedHash[i] != computedHash[i])
                     return false; // Exits early — leaks timing info
+                Thread.Sleep(2); // Simulate some work to amplify timing differences
             }
 
             return true;
